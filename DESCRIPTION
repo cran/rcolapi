@@ -1,0 +1,38 @@
+Package: rcolapi
+Title: Client for the 'Catalogue of Life' and 'ChecklistBank'
+Version: 0.0.2
+Authors@R: c(
+    person("Paul Efren", "Santos Andrade", email = "paulefrens@gmail.com", role = c("aut", "cre", "cph"),
+           comment = c(ORCID = "0000-0002-6635-0375")),
+    person("Markus", "Döring", email = "mdoering@gbif.org", role = "aut",
+           comment = c(ORCID = "0000-0001-7757-1889")),
+    person("Catalogue of Life", role = c("cph", "fnd"))
+  )
+Description: Access the Catalogue of Life (COL) through the 'ChecklistBank'
+    application programming interface (API) <https://api.checklistbank.org>.
+    Match scientific names against public datasets or COL releases and retrieve
+    accepted names, synonyms, classifications and geographic distributions.
+    Discover datasets and releases, navigate taxonomic trees and parse names
+    and controlled values. Return tabular results with input provenance and
+    per-row diagnostics for batch matching failures.
+License: MIT + file LICENSE
+URL: https://github.com/PaulESantos/rcolapi,
+        https://paulesantos.github.io/rcolapi/
+BugReports: https://github.com/PaulESantos/rcolapi/issues
+Depends: R (>= 4.1)
+Imports: cli, httr2 (>= 1.1.0), rlang, tibble, utils, vctrs
+Suggests: httptest2, knitr, rmarkdown, testthat (>= 3.1.7), withr
+VignetteBuilder: knitr
+Config/roxygen2/version: 8.1.1
+Config/testthat/edition: 3
+Encoding: UTF-8
+Language: en-GB
+NeedsCompilation: no
+Packaged: 2026-11-22 20:52:15 UTC; PC
+Author: Paul Efren Santos Andrade [aut, cre, cph] (ORCID:
+    <https://orcid.org/0000-0002-6635-0375>),
+  Markus Döring [aut] (ORCID: <https://orcid.org/0000-0001-7757-1889>),
+  Catalogue of Life [cph, fnd]
+Maintainer: Paul Efren Santos Andrade <paulefrens@gmail.com>
+Repository: CRAN
+Date/Publication: 2026-12-15 16:00:02 UTC
